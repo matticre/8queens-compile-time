@@ -59,7 +59,7 @@ using VectorSolution = std::vector<Queen>;
 template <Solution S>
 struct Partial_Solution {
     S d_solution;
-    size_t d_number_of_pieces;
+    size_t d_number_of_pieces {};
 
     Partial_Solution(size_t board_size)
         requires std::is_same_v<S, VectorSolution> :
