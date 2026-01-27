@@ -4,7 +4,7 @@ This project presents a solution to the [Eight Queens Problem](https://en.wikipe
 
 ## Overview
 
-The logic for this implementation was inspired by a talk I attended at a C++ conference in **Pavia on October 25th**. While the Eight Queens problem is a classic algorithmic challenge, solving it during compilation adds a layer of complexity that makes the project significantly more interesting.
+The logic for this implementation was inspired by a [talk](https://www.youtube.com/watch?v=aAY4RX2gtD0) I attended at a C++ conference in **Pavia on October 25th**. While the Eight Queens problem is a classic algorithmic challenge, solving it during compilation adds a layer of complexity that makes the project significantly more interesting.
 
 I recreated this solution to deepen my understanding of **compile-time programming**. Shifting logic from runtime to compile-time often results in faster execution and allows for stricter code validation.
 
